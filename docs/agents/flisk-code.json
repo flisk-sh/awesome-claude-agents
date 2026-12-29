@@ -1,0 +1,10 @@
+{
+  "name": "Flisk Code",
+  "text": "A lean coding agent. It uses Flisk Inference, or another provider with a key.",
+  "site": "https://code.flisk.si",
+  "repo": "flisk-sh/code",
+  "group": "By Flisk",
+  "runs": "computer",
+  "touches": "Works in the one folder you start it from, and asks before it writes or runs anything.",
+  "icon": "code"
+}

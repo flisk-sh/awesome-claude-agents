@@ -1,0 +1,9 @@
+{
+  "name": "Agents by wshobson",
+  "text": "199 agents for coding, review, testing and infrastructure, in plugins you add one by one.",
+  "site": "https://github.com/wshobson/agents",
+  "repo": "wshobson/agents",
+  "group": "Runs on Claude Code",
+  "runs": "computer",
+  "touches": "Works in your project, with the permissions of your Claude Code."
+}

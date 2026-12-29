@@ -1,0 +1,9 @@
+{
+  "name": "OpenCode",
+  "text": "An open source coding agent for the terminal and the desktop.",
+  "site": "https://opencode.ai",
+  "repo": "anomalyco/opencode",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "Changes files and runs commands in your project."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "goose",
+  "text": "A general agent for coding, research, writing and data, as a desktop app or in the terminal.",
+  "site": "https://goose-docs.ai",
+  "repo": "aaif-goose/goose",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "Runs commands and uses the tools you connect."
+}
