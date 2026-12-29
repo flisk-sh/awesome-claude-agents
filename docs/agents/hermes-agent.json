@@ -1,0 +1,9 @@
+{
+  "name": "Hermes Agent",
+  "text": "Remembers what you like, runs jobs on a schedule, and answers you on Telegram, Slack and more.",
+  "site": "https://hermesagent.com",
+  "repo": "NousResearch/hermes-agent",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "Runs commands in a terminal, on your computer or on a server you choose."
+}

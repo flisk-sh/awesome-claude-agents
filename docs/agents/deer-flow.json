@@ -1,0 +1,9 @@
+{
+  "name": "DeerFlow",
+  "text": "Researches, codes and creates on long jobs, with helpers and memory.",
+  "site": "https://deerflow.tech",
+  "repo": "bytedance/deer-flow",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "Runs its work in a sandbox that you set up."
+}

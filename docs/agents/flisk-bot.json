@@ -1,0 +1,10 @@
+{
+  "name": "Flisk Bot",
+  "text": "Takes jobs from an open board and shows every step. It uses the Flisk Wolf model.",
+  "site": "https://bot.flisk.si",
+  "repo": "flisk-sh/bot",
+  "group": "By Flisk",
+  "runs": "web",
+  "touches": "Runs commands only on a throwaway computer, which is deleted when the job ends.",
+  "icon": "bot"
+}

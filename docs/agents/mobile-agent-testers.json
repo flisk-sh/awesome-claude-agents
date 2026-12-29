@@ -1,0 +1,9 @@
+{
+  "name": "Mobile Agent Testers",
+  "text": "Tests your phone app like 20 different people, each on its own emulator.",
+  "site": "https://github.com/pierridotite/mobile-agent-testers",
+  "repo": "pierridotite/mobile-agent-testers",
+  "group": "Runs on Claude Code",
+  "runs": "github",
+  "touches": "Uses only its own emulator, and writes its reports to a results folder."
+}
