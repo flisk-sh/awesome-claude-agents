@@ -1,11 +1,11 @@
-<!-- Made by build.mjs from docs/agents/. Do not change it here: see CONTRIBUTING.md -->
+<!-- Made by kit/build.mjs from docs/agents/. Do not change it here: see CONTRIBUTING.md -->
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/bot.svg" width="88" height="88" alt="">
 
 # Awesome Claude Agents
 
-**Give an agent a goal, and it does the steps.**
+**Agents that finish the job. Give an agent a goal, and it does the steps.**
 
 2 by [Flisk](https://flisk.si), then 8 from other people.
 
@@ -169,6 +169,7 @@ On GitHub Actions · Uses only its own emulator, and writes its reports to a res
 | [Awesome Claude Skills](https://github.com/flisk-sh/awesome-claude-skills) | Teach Claude a job |
 | [Awesome Claude Apps](https://github.com/flisk-sh/awesome-claude-apps) | Apps you open and use |
 | [Awesome MCP Servers](https://github.com/flisk-sh/awesome-mcp-servers) | Tools that Claude can use |
+| [DevEx Roadmap](https://github.com/flisk-sh/roadmap) | Compare developer tools |
 
 ## Before you use one
 
