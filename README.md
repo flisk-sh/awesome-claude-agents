@@ -170,6 +170,7 @@ On GitHub Actions · Uses only its own emulator, and writes its reports to a res
 | [Awesome Claude Apps](https://github.com/flisk-sh/awesome-claude-apps) | Apps you open and use |
 | [Awesome MCP Servers](https://github.com/flisk-sh/awesome-mcp-servers) | Tools that Claude can use |
 | [DevEx Roadmap](https://github.com/flisk-sh/roadmap) | Compare developer tools |
+| [Awesome AI Built Websites](https://github.com/flisk-sh/awesome-ai-built-websites) | Live sites made with AI models, side by side |
 
 ## Before you use one
 
