@@ -7,7 +7,7 @@
 
 **Agents that finish the job. Give an agent a goal, and it does the steps.**
 
-2 by [Flisk](https://flisk.si), then 8 from other people.
+2 by [Flisk](https://flisk.si), then 10 from other people.
 
 **[agents.flisk.si](https://agents.flisk.si/)**: search the list · **[Add yours](https://github.com/flisk-sh/awesome-claude-agents/new/main?filename=docs%2Fagents%2Fmy-agent.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Agent%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fexample.com%22%2C%0A%20%20%22repo%22%3A%20%22me%2Fmy-repository%22%2C%0A%20%20%22group%22%3A%20%22Runs%20on%20Claude%20Code%22%2C%0A%20%20%22runs%22%3A%20%22computer%22%2C%0A%20%20%22touches%22%3A%20%22Reads%20and%20changes%20the%20files%20in%20the%20folder%20you%20start%20it%20from.%22%0A%7D%0A)**
 
@@ -71,6 +71,19 @@ On your computer · Runs its work in a sandbox that you set up. · [Code](https:
 </td>
 <td width="50%" valign="top">
 
+### [ECC](https://ecc.tools)
+
+It installs agents, skills, hooks, and security scanning into AI coding tools such as Claude Code and Codex.
+
+On your computer · It can read and modify local project files and run commands through the connected coding agent. · [Code](https://github.com/affaan-m/ecc)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/affaan-m-ecc.svg?period=weekly&size=small)](https://ranker.flisk.si/p/affaan-m-ecc)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [goose](https://goose-docs.ai)
 
 A general agent for coding, research, writing and data, as a desktop app or in the terminal.
@@ -80,8 +93,6 @@ On your computer · Runs commands and uses the tools you connect. · [Code](http
 [![Flisk Ranker](https://ranker.flisk.si/badge/block-goose.svg?period=weekly&size=small)](https://ranker.flisk.si/p/block-goose)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Hermes Agent](https://hermesagent.com)
@@ -93,6 +104,8 @@ On your computer · Runs commands in a terminal, on your computer or on a server
 [![Flisk Ranker](https://ranker.flisk.si/badge/nousresearch-hermes-agent.svg?period=weekly&size=small)](https://ranker.flisk.si/p/nousresearch-hermes-agent)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [OpenCode](https://opencode.ai)
@@ -102,6 +115,17 @@ An open source coding agent for the terminal and the desktop.
 On your computer · Changes files and runs commands in your project. · [Code](https://github.com/anomalyco/opencode)
 
 [![Flisk Ranker](https://ranker.flisk.si/badge/anomalyco-opencode.svg?period=weekly&size=small)](https://ranker.flisk.si/p/anomalyco-opencode)
+
+</td>
+<td width="50%" valign="top">
+
+### [reverse-api-engineer](https://reverseapi.dev)
+
+A person gives it a website goal, and it reads page requests, writes a typed API client in their language, and verifies it works.
+
+On your computer · It can read website requests, write code files on the user's machine, and run commands to verify generated clients. · [Code](https://github.com/kalil0321/reverse-api-engineer)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/kalil0321-reverse-api-engineer.svg?period=weekly&size=small)](https://ranker.flisk.si/p/kalil0321-reverse-api-engineer)
 
 </td>
 </tr>
@@ -121,7 +145,7 @@ Made by people outside Flisk. They need Claude Code, and use your own plan or ke
 
 On your computer · Works in your project, with the permissions of your Claude Code. · [Code](https://github.com/wshobson/agents)
 
-
+[![Flisk Ranker](https://ranker.flisk.si/badge/wshobson-agents.svg?period=weekly&size=small)](https://ranker.flisk.si/p/wshobson-agents)
 
 </td>
 <td width="50%" valign="top">
