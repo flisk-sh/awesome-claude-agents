@@ -1,0 +1,9 @@
+{
+  "name": "ECC",
+  "text": "It installs agents, skills, hooks, and security scanning into AI coding tools such as Claude Code and Codex.",
+  "site": "https://ecc.tools",
+  "repo": "affaan-m/ecc",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "It can read and modify local project files and run commands through the connected coding agent."
+}
