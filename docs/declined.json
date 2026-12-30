@@ -1,0 +1,6 @@
+[
+ {
+  "repo": "future-agi/omega",
+  "why": "The README admits its live runtime demo uses scripted stand-ins playing the models rather than real autonomous operation, so it is not clearly a working worker today."
+ }
+]

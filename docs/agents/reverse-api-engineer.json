@@ -1,0 +1,9 @@
+{
+  "name": "reverse-api-engineer",
+  "text": "A person gives it a website goal, and it reads page requests, writes a typed API client in their language, and verifies it works.",
+  "site": "https://reverseapi.dev",
+  "repo": "kalil0321/reverse-api-engineer",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "It can read website requests, write code files on the user's machine, and run commands to verify generated clients."
+}
