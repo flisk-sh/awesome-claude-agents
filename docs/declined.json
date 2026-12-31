@@ -10,5 +10,17 @@
  {
   "repo": "deepseek-ai/deepseek-harness",
   "why": "It is an agent harness (a framework for building and running agents), not a worker that takes a goal and chooses steps on its own."
+ },
+ {
+  "repo": "future-agi/future-agi",
+  "why": "The repository is a platform library and observability suite with SDKs and tracing instrumentation, not an autonomous worker that takes a goal and chooses its own steps."
+ },
+ {
+  "repo": "deepseek-ai/deepseek-harness",
+  "why": "The README does not provide enough evidence that the tool works today as a goal-driven agent where a person gives it a goal and it chooses its own steps."
+ },
+ {
+  "repo": "yetone/magpie",
+  "why": "The repository asks users to sign in with subscriptions to other services such as Claude Code and ChatGPT Pro, which is prohibited by the rules."
  }
 ]
