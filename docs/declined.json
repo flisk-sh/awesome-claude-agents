@@ -22,5 +22,9 @@
  {
   "repo": "yetone/magpie",
   "why": "The repository asks users to sign in with subscriptions to other services such as Claude Code and ChatGPT Pro, which is prohibited by the rules."
+ },
+ {
+  "repo": "graphify-labs/graphify",
+  "why": "It is a tool that turns a codebase into a knowledge graph, not a worker that takes a goal and chooses steps on its own."
  }
 ]
