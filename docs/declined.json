@@ -2,5 +2,13 @@
  {
   "repo": "future-agi/omega",
   "why": "The README admits its live runtime demo uses scripted stand-ins playing the models rather than real autonomous operation, so it is not clearly a working worker today."
+ },
+ {
+  "repo": "future-agi/future-agi",
+  "why": "It is an observability and evaluation platform you configure, not a worker that takes a goal and autonomously chooses steps."
+ },
+ {
+  "repo": "deepseek-ai/deepseek-harness",
+  "why": "It is an agent harness (a framework for building and running agents), not a worker that takes a goal and chooses steps on its own."
  }
 ]

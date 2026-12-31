@@ -1,0 +1,9 @@
+{
+  "name": "Graphify",
+  "text": "Maps a codebase into a queryable knowledge graph with dependency paths, subsystems, and concept explanations, using local AST parsing.",
+  "site": "https://www.graphify.com",
+  "repo": "graphify-labs/graphify",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "Reads source code, docs, PDFs, and images from a project directory; writes graph output files locally."
+}
