@@ -7,7 +7,7 @@
 
 **Agents that finish the job. Give an agent a goal, and it does the steps.**
 
-2 by [Flisk](https://flisk.si), then 10 from other people.
+2 by [Flisk](https://flisk.si), then 12 from other people.
 
 **[agents.flisk.si](https://agents.flisk.si/)**: search the list · **[Add yours](https://github.com/flisk-sh/awesome-claude-agents/new/main?filename=docs%2Fagents%2Fmy-agent.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Agent%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fexample.com%22%2C%0A%20%20%22repo%22%3A%20%22me%2Fmy-repository%22%2C%0A%20%20%22group%22%3A%20%22Runs%20on%20Claude%20Code%22%2C%0A%20%20%22runs%22%3A%20%22computer%22%2C%0A%20%20%22touches%22%3A%20%22Reads%20and%20changes%20the%20files%20in%20the%20folder%20you%20start%20it%20from.%22%0A%7D%0A)**
 
@@ -108,6 +108,17 @@ On your computer · Runs commands in a terminal, on your computer or on a server
 <tr>
 <td width="50%" valign="top">
 
+### [LangBot](https://space.langbot.app/cloud)
+
+Deploy AI agents into chat apps like Discord, Telegram, and Slack to answer questions, run workflows, and automate routine tasks.
+
+On your computer · Reads and sends messages in connected chat platforms, reads knowledge base documents, and calls AI model APIs. · [Code](https://github.com/langbot-app/langbot)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/langbot-app-langbot.svg?period=weekly&size=small)](https://ranker.flisk.si/p/langbot-app-langbot)
+
+</td>
+<td width="50%" valign="top">
+
 ### [OpenCode](https://opencode.ai)
 
 An open source coding agent for the terminal and the desktop.
@@ -117,6 +128,8 @@ On your computer · Changes files and runs commands in your project. · [Code](h
 [![Flisk Ranker](https://ranker.flisk.si/badge/anomalyco-opencode.svg?period=weekly&size=small)](https://ranker.flisk.si/p/anomalyco-opencode)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [reverse-api-engineer](https://reverseapi.dev)
@@ -172,6 +185,19 @@ On your computer · Reads the website you name, with the permissions of your Cla
 [![Flisk Ranker](https://ranker.flisk.si/badge/agricidaniel-claude-seo.svg?period=weekly&size=small)](https://ranker.flisk.si/p/agricidaniel-claude-seo)
 
 </td>
+<td width="50%" valign="top">
+
+### [Hallmark](https://www.usehallmark.com/)
+
+Give it a goal like a booking page and it picks a theme, builds the HTML, lints it in a browser, and reviews the result.
+
+On your computer · Reads project files, captures screenshots from URLs or dev servers, writes HTML and CSS, and runs browser checks. · [Code](https://github.com/nutlope/hallmark)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/nutlope-hallmark.svg?period=weekly&size=small)](https://ranker.flisk.si/p/nutlope-hallmark)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers)
