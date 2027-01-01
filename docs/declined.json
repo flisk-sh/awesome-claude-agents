@@ -26,5 +26,13 @@
  {
   "repo": "graphify-labs/graphify",
   "why": "It is a tool that turns a codebase into a knowledge graph, not a worker that takes a goal and chooses steps on its own."
+ },
+ {
+  "repo": "shanraisshan/claude-code-best-practice",
+  "why": "It is a documentation and reference repository of best-practice markdown files, not a worker that takes a goal and chooses steps."
+ },
+ {
+  "repo": "openmontageinc/openmontage",
+  "why": "The description claims 'World's first' and 'The first open-source, agentic video production system,' which are superlative claims rather than a plain description of what it does."
  }
 ]

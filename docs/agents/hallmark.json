@@ -1,0 +1,9 @@
+{
+  "name": "Hallmark",
+  "text": "Give it a goal like a booking page and it picks a theme, builds the HTML, lints it in a browser, and reviews the result.",
+  "site": "https://www.usehallmark.com/",
+  "repo": "nutlope/hallmark",
+  "group": "Runs on Claude Code",
+  "runs": "computer",
+  "touches": "Reads project files, captures screenshots from URLs or dev servers, writes HTML and CSS, and runs browser checks."
+}
