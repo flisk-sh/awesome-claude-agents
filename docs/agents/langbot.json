@@ -1,0 +1,9 @@
+{
+  "name": "LangBot",
+  "text": "Deploy AI agents into chat apps like Discord, Telegram, and Slack to answer questions, run workflows, and automate routine tasks.",
+  "site": "https://space.langbot.app/cloud",
+  "repo": "langbot-app/langbot",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "Reads and sends messages in connected chat platforms, reads knowledge base documents, and calls AI model APIs."
+}
