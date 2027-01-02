@@ -46,5 +46,9 @@
  {
   "repo": "hkuds/deeptutor",
   "why": "It is primarily a conversational tutoring chat window, not a worker that takes a goal and autonomously chooses and executes steps."
+ },
+ {
+  "repo": "cloudflare/computer",
+  "why": "The repository is a library and framework for building worker agents rather than a standalone worker that accepts a goal and chooses its own steps, and it requires Cloudflare account setup rather than being directly tryable without talking to sales or provisioning infrastructure."
  }
 ]
