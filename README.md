@@ -7,7 +7,7 @@
 
 **Agents that finish the job. Give an agent a goal, and it does the steps.**
 
-2 by [Flisk](https://flisk.si), then 12 from other people.
+2 by [Flisk](https://flisk.si), then 15 from other people.
 
 **[agents.flisk.si](https://agents.flisk.si/)**: search the list · **[Add yours](https://github.com/flisk-sh/awesome-claude-agents/new/main?filename=docs%2Fagents%2Fmy-agent.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Agent%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fexample.com%22%2C%0A%20%20%22repo%22%3A%20%22me%2Fmy-repository%22%2C%0A%20%20%22group%22%3A%20%22Runs%20on%20Claude%20Code%22%2C%0A%20%20%22runs%22%3A%20%22computer%22%2C%0A%20%20%22touches%22%3A%20%22Reads%20and%20changes%20the%20files%20in%20the%20folder%20you%20start%20it%20from.%22%0A%7D%0A)**
 
@@ -108,6 +108,17 @@ On your computer · Runs commands in a terminal, on your computer or on a server
 <tr>
 <td width="50%" valign="top">
 
+### [icm-architect](https://github.com/rindig/icm-architect)
+
+Designs a process, idea, or problem into a structured folder workspace for agents, or restructures an existing folder into one.
+
+On your computer · Reads and restructures folders and markdown files on the user's system. · [Code](https://github.com/rindig/icm-architect)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/rindig-icm-architect.svg?period=weekly&size=small)](https://ranker.flisk.si/p/rindig-icm-architect)
+
+</td>
+<td width="50%" valign="top">
+
 ### [LangBot](https://space.langbot.app/cloud)
 
 Deploy AI agents into chat apps like Discord, Telegram, and Slack to answer questions, run workflows, and automate routine tasks.
@@ -117,6 +128,8 @@ On your computer · Reads and sends messages in connected chat platforms, reads 
 [![Flisk Ranker](https://ranker.flisk.si/badge/langbot-app-langbot.svg?period=weekly&size=small)](https://ranker.flisk.si/p/langbot-app-langbot)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [OpenCode](https://opencode.ai)
@@ -126,6 +139,17 @@ An open source coding agent for the terminal and the desktop.
 On your computer · Changes files and runs commands in your project. · [Code](https://github.com/anomalyco/opencode)
 
 [![Flisk Ranker](https://ranker.flisk.si/badge/anomalyco-opencode.svg?period=weekly&size=small)](https://ranker.flisk.si/p/anomalyco-opencode)
+
+</td>
+<td width="50%" valign="top">
+
+### [OpenFilm](https://openfilm.dev)
+
+Give a coding agent a video goal and it finds footage, music, and voices, writes shots, and cuts them into a film you can edit by hand.
+
+On your computer · Reads and writes local video, audio, and image files; runs ffmpeg; renders frames in a browser; exports video files. · [Code](https://github.com/openfilm/openfilm)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/openfilm-openfilm.svg?period=weekly&size=small)](https://ranker.flisk.si/p/openfilm-openfilm)
 
 </td>
 </tr>
@@ -139,6 +163,17 @@ A person gives it a website goal, and it reads page requests, writes a typed API
 On your computer · It can read website requests, write code files on the user's machine, and run commands to verify generated clients. · [Code](https://github.com/kalil0321/reverse-api-engineer)
 
 [![Flisk Ranker](https://ranker.flisk.si/badge/kalil0321-reverse-api-engineer.svg?period=weekly&size=small)](https://ranker.flisk.si/p/kalil0321-reverse-api-engineer)
+
+</td>
+<td width="50%" valign="top">
+
+### [SpannerCG](https://docs.cloud.google.com/spanner/docs/graph/overview)
+
+A person gives it a goal about code, and it chooses steps to retrieve source code, call paths, and blast radius from a shared graph.
+
+On your computer · reads code repositories and Spanner databases, and writes configuration and indexed graph data. · [Code](https://github.com/cloudspannerecosystem/spannercg)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/cloudspannerecosystem-spannercg.svg?period=weekly&size=small)](https://ranker.flisk.si/p/cloudspannerecosystem-spannercg)
 
 </td>
 </tr>
