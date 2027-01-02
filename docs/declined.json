@@ -42,5 +42,9 @@
  {
   "repo": "openmontageinc/openmontage",
   "why": "The description claims 'World's first' and 'The first open-source, agentic video production system,' which are superlative claims rather than a plain description of what it does."
+ },
+ {
+  "repo": "hkuds/deeptutor",
+  "why": "It is primarily a conversational tutoring chat window, not a worker that takes a goal and autonomously chooses and executes steps."
  }
 ]
