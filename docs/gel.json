@@ -72,6 +72,6 @@
   },
   "finished": {
     "what": "Opened an agent they found",
-    "event": "open_entry"
+    "event": ["open_entry"]
   }
 }
