@@ -1,0 +1,9 @@
+{
+  "name": "SpannerCG",
+  "text": "A person gives it a goal about code, and it chooses steps to retrieve source code, call paths, and blast radius from a shared graph.",
+  "site": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+  "repo": "cloudspannerecosystem/spannercg",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "reads code repositories and Spanner databases, and writes configuration and indexed graph data."
+}

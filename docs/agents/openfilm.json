@@ -1,0 +1,9 @@
+{
+  "name": "OpenFilm",
+  "text": "Give a coding agent a video goal and it finds footage, music, and voices, writes shots, and cuts them into a film you can edit by hand.",
+  "site": "https://openfilm.dev",
+  "repo": "openfilm/openfilm",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "Reads and writes local video, audio, and image files; runs ffmpeg; renders frames in a browser; exports video files."
+}

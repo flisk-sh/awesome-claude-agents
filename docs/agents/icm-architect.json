@@ -1,0 +1,9 @@
+{
+  "name": "icm-architect",
+  "text": "Designs a process, idea, or problem into a structured folder workspace for agents, or restructures an existing folder into one.",
+  "site": "https://github.com/rindig/icm-architect",
+  "repo": "rindig/icm-architect",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "Reads and restructures folders and markdown files on the user's system."
+}
