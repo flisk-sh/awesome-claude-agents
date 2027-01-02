@@ -1,0 +1,9 @@
+{
+  "name": "DeepTutor",
+  "text": "A person can use it as a tutoring workspace to learn, research, and practice with an agent.",
+  "site": "https://github.com/hkuds/deeptutor",
+  "repo": "hkuds/deeptutor",
+  "group": "Works with many models",
+  "runs": "computer",
+  "touches": "It can read user files and chat history, and run model-based tutoring steps."
+}
